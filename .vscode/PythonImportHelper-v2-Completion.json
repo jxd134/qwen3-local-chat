@@ -1,0 +1,805 @@
+[
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "asyncio",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "asyncio",
+        "description": "asyncio",
+        "detail": "asyncio",
+        "documentation": {}
+    },
+    {
+        "label": "re",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "re",
+        "description": "re",
+        "detail": "re",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "time",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "time",
+        "description": "time",
+        "detail": "time",
+        "documentation": {}
+    },
+    {
+        "label": "threading",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "threading",
+        "description": "threading",
+        "detail": "threading",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Generator",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Tuple",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "chainlit",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "chainlit",
+        "description": "chainlit",
+        "detail": "chainlit",
+        "documentation": {}
+    },
+    {
+        "label": "SQLAlchemyDataLayer",
+        "importPath": "chainlit.data.sql_alchemy",
+        "description": "chainlit.data.sql_alchemy",
+        "isExtraImport": true,
+        "detail": "chainlit.data.sql_alchemy",
+        "documentation": {}
+    },
+    {
+        "label": "TextIteratorStreamer",
+        "importPath": "transformers",
+        "description": "transformers",
+        "isExtraImport": true,
+        "detail": "transformers",
+        "documentation": {}
+    },
+    {
+        "label": "AutoModelForCausalLM",
+        "importPath": "transformers",
+        "description": "transformers",
+        "isExtraImport": true,
+        "detail": "transformers",
+        "documentation": {}
+    },
+    {
+        "label": "AutoTokenizer",
+        "importPath": "transformers",
+        "description": "transformers",
+        "isExtraImport": true,
+        "detail": "transformers",
+        "documentation": {}
+    },
+    {
+        "label": "BitsAndBytesConfig",
+        "importPath": "transformers",
+        "description": "transformers",
+        "isExtraImport": true,
+        "detail": "transformers",
+        "documentation": {}
+    },
+    {
+        "label": "serve.server",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "serve.server",
+        "description": "serve.server",
+        "detail": "serve.server",
+        "documentation": {}
+    },
+    {
+        "label": "Config",
+        "importPath": "utils.config",
+        "description": "utils.config",
+        "isExtraImport": true,
+        "detail": "utils.config",
+        "documentation": {}
+    },
+    {
+        "label": "Config",
+        "importPath": "utils.config",
+        "description": "utils.config",
+        "isExtraImport": true,
+        "detail": "utils.config",
+        "documentation": {}
+    },
+    {
+        "label": "Config",
+        "importPath": "utils.config",
+        "description": "utils.config",
+        "isExtraImport": true,
+        "detail": "utils.config",
+        "documentation": {}
+    },
+    {
+        "label": "Config",
+        "importPath": "utils.config",
+        "description": "utils.config",
+        "isExtraImport": true,
+        "detail": "utils.config",
+        "documentation": {}
+    },
+    {
+        "label": "Config",
+        "importPath": "utils.config",
+        "description": "utils.config",
+        "isExtraImport": true,
+        "detail": "utils.config",
+        "documentation": {}
+    },
+    {
+        "label": "Logger",
+        "importPath": "utils.logger",
+        "description": "utils.logger",
+        "isExtraImport": true,
+        "detail": "utils.logger",
+        "documentation": {}
+    },
+    {
+        "label": "PerformanceMonitor",
+        "importPath": "utils.logger",
+        "description": "utils.logger",
+        "isExtraImport": true,
+        "detail": "utils.logger",
+        "documentation": {}
+    },
+    {
+        "label": "Logger",
+        "importPath": "utils.logger",
+        "description": "utils.logger",
+        "isExtraImport": true,
+        "detail": "utils.logger",
+        "documentation": {}
+    },
+    {
+        "label": "Logger",
+        "importPath": "utils.logger",
+        "description": "utils.logger",
+        "isExtraImport": true,
+        "detail": "utils.logger",
+        "documentation": {}
+    },
+    {
+        "label": "Logger",
+        "importPath": "utils.logger",
+        "description": "utils.logger",
+        "isExtraImport": true,
+        "detail": "utils.logger",
+        "documentation": {}
+    },
+    {
+        "label": "Logger",
+        "importPath": "utils.logger",
+        "description": "utils.logger",
+        "isExtraImport": true,
+        "detail": "utils.logger",
+        "documentation": {}
+    },
+    {
+        "label": "sqlite3",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sqlite3",
+        "description": "sqlite3",
+        "detail": "sqlite3",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "torch",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "torch",
+        "description": "torch",
+        "detail": "torch",
+        "documentation": {}
+    },
+    {
+        "label": "subprocess",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "subprocess",
+        "description": "subprocess",
+        "detail": "subprocess",
+        "documentation": {}
+    },
+    {
+        "label": "psutil",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "psutil",
+        "description": "psutil",
+        "detail": "psutil",
+        "documentation": {}
+    },
+    {
+        "label": "get_data_layer",
+        "kind": 2,
+        "importPath": "scripts.serve.chainlit_app",
+        "description": "scripts.serve.chainlit_app",
+        "peekOfCode": "def get_data_layer():\n    \"\"\"使用 SQLAlchemy + aiosqlite 将 Chainlit 会话持久化到本地 SQLite。\"\"\"\n    db_url = f\"sqlite+aiosqlite:///{Config.CHAINLIT_DB_PATH}\"\n    return SQLAlchemyDataLayer(conninfo=db_url)\n# ── 认证（Chainlit 历史会话需要认证才能按用户区分）──────────────────────────────\n@cl.password_auth_callback\ndef auth_callback(username: str, password: str):\n    \"\"\"简单密码认证。可按需替换为数据库校验。\"\"\"\n    if (username, password) == (\"admin\", \"admin\"):\n        return cl.User(",
+        "detail": "scripts.serve.chainlit_app",
+        "documentation": {}
+    },
+    {
+        "label": "auth_callback",
+        "kind": 2,
+        "importPath": "scripts.serve.chainlit_app",
+        "description": "scripts.serve.chainlit_app",
+        "peekOfCode": "def auth_callback(username: str, password: str):\n    \"\"\"简单密码认证。可按需替换为数据库校验。\"\"\"\n    if (username, password) == (\"admin\", \"admin\"):\n        return cl.User(\n            identifier=\"admin\",\n            metadata={\"role\": \"admin\", \"provider\": \"credentials\"},\n        )\n    return None\n# ── 恢复历史会话 ────────────────────────────────────────────────────────────────\n@cl.on_chat_resume",
+        "detail": "scripts.serve.chainlit_app",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"PYTORCH_CUDA_ALLOC_CONF\"]",
+        "kind": 5,
+        "importPath": "scripts.serve.chainlit_app",
+        "description": "scripts.serve.chainlit_app",
+        "peekOfCode": "os.environ[\"PYTORCH_CUDA_ALLOC_CONF\"] = \"expandable_segments:True\"\nimport asyncio\nimport re\nimport sys\nimport time\nimport threading\nfrom pathlib import Path\nfrom typing import List, Dict, Generator\n# 确保 scripts/ 在导入路径中\nsys.path.insert(0, str(Path(__file__).parent.parent))",
+        "detail": "scripts.serve.chainlit_app",
+        "documentation": {}
+    },
+    {
+        "label": "log",
+        "kind": 5,
+        "importPath": "scripts.serve.chainlit_app",
+        "description": "scripts.serve.chainlit_app",
+        "peekOfCode": "log = Logger\n# ── Chainlit 数据持久化（历史会话）──────────────────────────────────────────────\ndef _init_chainlit_db():\n    \"\"\"确保 Chainlit 数据层所需的 SQLite 表已创建。\n    SQLAlchemyDataLayer 本身不建表（设计面向已有 PostgreSQL schema），\n    因此需要在应用启动前用 sqlite3 手动初始化。\n    \"\"\"\n    import sqlite3\n    db_path = str(Config.CHAINLIT_DB_PATH)\n    log.info(f\"初始化 Chainlit 数据库: {db_path}\")",
+        "detail": "scripts.serve.chainlit_app",
+        "documentation": {}
+    },
+    {
+        "label": "_STRIP_SPECIAL",
+        "kind": 5,
+        "importPath": "scripts.serve.chainlit_app",
+        "description": "scripts.serve.chainlit_app",
+        "peekOfCode": "_STRIP_SPECIAL = re.compile(r\"<\\|im_start\\|>|<\\|im_end\\|>|<\\|endoftext\\|>\")\ndef _stream_tokens(messages: List[Dict]) -> Generator[str, None, None]:\n    \"\"\"\n    使用 TextIteratorStreamer 逐 token 生成，在独立线程中跑 model.generate。\n    yields str tokens.\n    \"\"\"\n    import torch\n    chat_messages = [{\"role\": \"system\", \"content\": \"You are a helpful assistant.\"}]\n    chat_messages.extend(messages)\n    if hasattr(srv.tokenizer, \"apply_chat_template\"):",
+        "detail": "scripts.serve.chainlit_app",
+        "documentation": {}
+    },
+    {
+        "label": "init_app",
+        "kind": 2,
+        "importPath": "scripts.serve.server",
+        "description": "scripts.serve.server",
+        "peekOfCode": "def init_app(db_file_path: str):\n    \"\"\"Initialize Flask app with database path\"\"\"\n    global db_path\n    db_path = db_file_path\n    init_database()\ndef init_database():\n    \"\"\"Initialize SQLite database\"\"\"\n    conn = sqlite3.connect(db_path)\n    cursor = conn.cursor()\n    cursor.execute(\"\"\"",
+        "detail": "scripts.serve.server",
+        "documentation": {}
+    },
+    {
+        "label": "init_database",
+        "kind": 2,
+        "importPath": "scripts.serve.server",
+        "description": "scripts.serve.server",
+        "peekOfCode": "def init_database():\n    \"\"\"Initialize SQLite database\"\"\"\n    conn = sqlite3.connect(db_path)\n    cursor = conn.cursor()\n    cursor.execute(\"\"\"\n        CREATE TABLE IF NOT EXISTS sessions (\n            session_id TEXT PRIMARY KEY,\n            name TEXT,\n            created_at TEXT NOT NULL,\n            updated_at TEXT NOT NULL",
+        "detail": "scripts.serve.server",
+        "documentation": {}
+    },
+    {
+        "label": "init_model",
+        "kind": 2,
+        "importPath": "scripts.serve.server",
+        "description": "scripts.serve.server",
+        "peekOfCode": "def init_model(model_name: str):\n    \"\"\"Initialize model and tokenizer with 4-bit quantization\"\"\"\n    global model, tokenizer\n    os.environ[\"HF_ENDPOINT\"] = \"https://hf-mirror.com\"\n    quant_config = BitsAndBytesConfig(\n        load_in_4bit=True,\n        bnb_4bit_quant_type=\"nf4\",\n        bnb_4bit_use_double_quant=True,\n        bnb_4bit_compute_dtype=torch.float16,\n    )",
+        "detail": "scripts.serve.server",
+        "documentation": {}
+    },
+    {
+        "label": "cleanup_model",
+        "kind": 2,
+        "importPath": "scripts.serve.server",
+        "description": "scripts.serve.server",
+        "peekOfCode": "def cleanup_model():\n    \"\"\"Clean up model from memory\"\"\"\n    global model, tokenizer\n    if model is not None:\n        del model\n    if tokenizer is not None:\n        del tokenizer\n    model = None\n    tokenizer = None\n    torch.cuda.empty_cache()",
+        "detail": "scripts.serve.server",
+        "documentation": {}
+    },
+    {
+        "label": "parse_response",
+        "kind": 2,
+        "importPath": "scripts.serve.server",
+        "description": "scripts.serve.server",
+        "peekOfCode": "def parse_response(raw_response: str) -> Tuple[str, str]:\n    \"\"\"Extract <think> content and the actual clean answer.\n    Handles: closed tags, unclosed tags, case-insensitive tags.\n    Also filters out Qwen3 special tokens (<|im_start|>, <|im_end|>, <|endoftext\\|>).\n    Returns (think_content, clean_answer).\n    \"\"\"\n    # 过滤 Qwen3 特殊标记（处理完整标记和部分残留）\n    _STRIP_SPECIAL = re.compile(r'<\\|im_start\\|>|<\\|im_end\\|>|<\\|endoftext\\|>')\n    raw_response = _STRIP_SPECIAL.sub('', raw_response)\n    # Case 1: properly closed <think>",
+        "detail": "scripts.serve.server",
+        "documentation": {}
+    },
+    {
+        "label": "save_session",
+        "kind": 2,
+        "importPath": "scripts.serve.server",
+        "description": "scripts.serve.server",
+        "peekOfCode": "def save_session(session_id: str, messages: List[Dict], name: Optional[str] = None):\n    \"\"\"Save session to SQLite database\"\"\"\n    conn = sqlite3.connect(db_path)\n    cursor = conn.cursor()\n    now = datetime.now().isoformat()\n    cursor.execute(\"SELECT session_id FROM sessions WHERE session_id = ?\", (session_id,))\n    if cursor.fetchone():\n        if name:\n            cursor.execute(\n                \"UPDATE sessions SET updated_at = ?, name = ? WHERE session_id = ?\",",
+        "detail": "scripts.serve.server",
+        "documentation": {}
+    },
+    {
+        "label": "load_session",
+        "kind": 2,
+        "importPath": "scripts.serve.server",
+        "description": "scripts.serve.server",
+        "peekOfCode": "def load_session(session_id: str) -> List[Dict]:\n    \"\"\"Load session from database\"\"\"\n    conn = sqlite3.connect(db_path)\n    cursor = conn.cursor()\n    cursor.execute(\n        \"SELECT role, content FROM messages WHERE session_id = ? ORDER BY id ASC\",\n        (session_id,)\n    )\n    messages = [{\"role\": row[0], \"content\": row[1]} for row in cursor.fetchall()]\n    conn.close()",
+        "detail": "scripts.serve.server",
+        "documentation": {}
+    },
+    {
+        "label": "delete_session",
+        "kind": 2,
+        "importPath": "scripts.serve.server",
+        "description": "scripts.serve.server",
+        "peekOfCode": "def delete_session(session_id: str):\n    \"\"\"Delete a session and its messages from the database\"\"\"\n    conn = sqlite3.connect(db_path)\n    cursor = conn.cursor()\n    cursor.execute(\"DELETE FROM messages WHERE session_id = ?\", (session_id,))\n    cursor.execute(\"DELETE FROM sessions WHERE session_id = ?\", (session_id,))\n    conn.commit()\n    conn.close()\ndef list_sessions() -> List[Dict]:\n    \"\"\"List all sessions\"\"\"",
+        "detail": "scripts.serve.server",
+        "documentation": {}
+    },
+    {
+        "label": "list_sessions",
+        "kind": 2,
+        "importPath": "scripts.serve.server",
+        "description": "scripts.serve.server",
+        "peekOfCode": "def list_sessions() -> List[Dict]:\n    \"\"\"List all sessions\"\"\"\n    conn = sqlite3.connect(db_path)\n    cursor = conn.cursor()\n    cursor.execute(\"\"\"\n        SELECT \n            s.session_id,\n            s.name,\n            s.created_at,\n            COUNT(m.id) as message_count",
+        "detail": "scripts.serve.server",
+        "documentation": {}
+    },
+    {
+        "label": "generate_response",
+        "kind": 2,
+        "importPath": "scripts.serve.server",
+        "description": "scripts.serve.server",
+        "peekOfCode": "def generate_response(messages: List[Dict], max_new_tokens: int = 256, temperature: float = 0.7) -> str:\n    \"\"\"Generate AI response\"\"\"\n    chat_messages = [{\"role\": \"system\", \"content\": \"You are a helpful assistant.\"}]\n    chat_messages.extend(messages)\n    if hasattr(tokenizer, \"apply_chat_template\"):\n        prompt_text = tokenizer.apply_chat_template(\n            chat_messages, tokenize=False, add_generation_prompt=True\n        )\n    else:\n        prompt_text = \"\\n\".join([f\"{m['role']}: {m['content']}\" for m in chat_messages])",
+        "detail": "scripts.serve.server",
+        "documentation": {}
+    },
+    {
+        "label": "model",
+        "kind": 5,
+        "importPath": "scripts.serve.server",
+        "description": "scripts.serve.server",
+        "peekOfCode": "model = None\ntokenizer = None\ndb_path = None\ndef init_app(db_file_path: str):\n    \"\"\"Initialize Flask app with database path\"\"\"\n    global db_path\n    db_path = db_file_path\n    init_database()\ndef init_database():\n    \"\"\"Initialize SQLite database\"\"\"",
+        "detail": "scripts.serve.server",
+        "documentation": {}
+    },
+    {
+        "label": "tokenizer",
+        "kind": 5,
+        "importPath": "scripts.serve.server",
+        "description": "scripts.serve.server",
+        "peekOfCode": "tokenizer = None\ndb_path = None\ndef init_app(db_file_path: str):\n    \"\"\"Initialize Flask app with database path\"\"\"\n    global db_path\n    db_path = db_file_path\n    init_database()\ndef init_database():\n    \"\"\"Initialize SQLite database\"\"\"\n    conn = sqlite3.connect(db_path)",
+        "detail": "scripts.serve.server",
+        "documentation": {}
+    },
+    {
+        "label": "db_path",
+        "kind": 5,
+        "importPath": "scripts.serve.server",
+        "description": "scripts.serve.server",
+        "peekOfCode": "db_path = None\ndef init_app(db_file_path: str):\n    \"\"\"Initialize Flask app with database path\"\"\"\n    global db_path\n    db_path = db_file_path\n    init_database()\ndef init_database():\n    \"\"\"Initialize SQLite database\"\"\"\n    conn = sqlite3.connect(db_path)\n    cursor = conn.cursor()",
+        "detail": "scripts.serve.server",
+        "documentation": {}
+    },
+    {
+        "label": "is_server_running",
+        "kind": 2,
+        "importPath": "scripts.serve.server_manager",
+        "description": "scripts.serve.server_manager",
+        "peekOfCode": "def is_server_running() -> bool:\n    \"\"\"Check if server is already running\"\"\"\n    if not Config.PID_FILE.exists():\n        return False\n    try:\n        with open(Config.PID_FILE, 'r') as f:\n            pid = int(f.read().strip())\n        return psutil.pid_exists(pid)\n    except (ValueError, FileNotFoundError):\n        return False",
+        "detail": "scripts.serve.server_manager",
+        "documentation": {}
+    },
+    {
+        "label": "get_running_pid",
+        "kind": 2,
+        "importPath": "scripts.serve.server_manager",
+        "description": "scripts.serve.server_manager",
+        "peekOfCode": "def get_running_pid() -> int:\n    \"\"\"Get PID of running server\"\"\"\n    try:\n        with open(Config.PID_FILE, 'r') as f:\n            return int(f.read().strip())\n    except (ValueError, FileNotFoundError):\n        return None\ndef stop_server() -> bool:\n    \"\"\"Stop running server\"\"\"\n    if not is_server_running():",
+        "detail": "scripts.serve.server_manager",
+        "documentation": {}
+    },
+    {
+        "label": "stop_server",
+        "kind": 2,
+        "importPath": "scripts.serve.server_manager",
+        "description": "scripts.serve.server_manager",
+        "peekOfCode": "def stop_server() -> bool:\n    \"\"\"Stop running server\"\"\"\n    if not is_server_running():\n        Logger.warning(\"No server running\")\n        return True\n    pid = get_running_pid()\n    if not pid:\n        Logger.error(\"Could not read PID from file\")\n        return False\n    try:",
+        "detail": "scripts.serve.server_manager",
+        "documentation": {}
+    },
+    {
+        "label": "start_chainlit_server",
+        "kind": 2,
+        "importPath": "scripts.serve.server_manager",
+        "description": "scripts.serve.server_manager",
+        "peekOfCode": "def start_chainlit_server(port: int = 8000, model: str = \"Qwen/Qwen3-8B\", foreground: bool = False) -> bool:\n    \"\"\"Start Chainlit web UI server\"\"\"\n    python_path = Config.get_venv_python()\n    if not python_path:\n        Logger.error(f\"Virtual environment not found: {Config.VENV_DIR}\")\n        return False\n    chainlit_app = Config.SCRIPTS_DIR / \"serve\" / \"chainlit_app.py\"\n    if not chainlit_app.exists():\n        Logger.error(f\"chainlit_app.py not found: {chainlit_app}\")\n        return False",
+        "detail": "scripts.serve.server_manager",
+        "documentation": {}
+    },
+    {
+        "label": "restart_server",
+        "kind": 2,
+        "importPath": "scripts.serve.server_manager",
+        "description": "scripts.serve.server_manager",
+        "peekOfCode": "def restart_server(port: int = 5000, model: str = \"Qwen/Qwen3-8B\") -> bool:\n    \"\"\"Restart Chainlit server\"\"\"\n    Logger.info(\"Restarting server...\")\n    if not stop_server():\n        Logger.error(\"Failed to stop server\")\n        return False\n    time.sleep(1)\n    return start_chainlit_server(port=port, model=model, foreground=False)\ndef status() -> bool:\n    \"\"\"Show server status\"\"\"",
+        "detail": "scripts.serve.server_manager",
+        "documentation": {}
+    },
+    {
+        "label": "status",
+        "kind": 2,
+        "importPath": "scripts.serve.server_manager",
+        "description": "scripts.serve.server_manager",
+        "peekOfCode": "def status() -> bool:\n    \"\"\"Show server status\"\"\"\n    if is_server_running():\n        pid = get_running_pid()\n        Logger.success(f\"Server is running (PID: {pid})\")\n        Logger.info(f\"📍 Access: http://localhost:5000\")\n        Logger.info(f\"📋 Log: {Config.LOG_FILE}\")\n        if Config.LOG_FILE.exists():\n            Logger.info(\"  Last 10 lines:\")\n            with open(Config.LOG_FILE, 'r') as f:",
+        "detail": "scripts.serve.server_manager",
+        "documentation": {}
+    },
+    {
+        "label": "check_venv_exists",
+        "kind": 2,
+        "importPath": "scripts.setup.check_env",
+        "description": "scripts.setup.check_env",
+        "peekOfCode": "def check_venv_exists():\n    \"\"\"Check if virtual environment exists\"\"\"\n    if Config.is_venv_exists():\n        Logger.success(f\"Virtual environment exists: {Config.VENV_DIR}\")\n        return True\n    else:\n        Logger.error(f\"Virtual environment not found: {Config.VENV_DIR}\")\n        Logger.info(\"Run: python scripts/setup/install_venv.py\")\n        return False\ndef check_dependencies():",
+        "detail": "scripts.setup.check_env",
+        "documentation": {}
+    },
+    {
+        "label": "check_dependencies",
+        "kind": 2,
+        "importPath": "scripts.setup.check_env",
+        "description": "scripts.setup.check_env",
+        "peekOfCode": "def check_dependencies():\n    \"\"\"Check if main dependencies are installed\"\"\"\n    python_path = Config.get_venv_python()\n    if not python_path:\n        return False\n    packages = [\n        ('torch', 'PyTorch'),\n        ('transformers', 'Transformers'),\n        ('chainlit', 'Chainlit'),\n    ]",
+        "detail": "scripts.setup.check_env",
+        "documentation": {}
+    },
+    {
+        "label": "check_database",
+        "kind": 2,
+        "importPath": "scripts.setup.check_env",
+        "description": "scripts.setup.check_env",
+        "peekOfCode": "def check_database():\n    \"\"\"Check if database exists\"\"\"\n    if Config.DB_PATH.exists():\n        Logger.success(f\"Database exists: {Config.DB_PATH}\")\n        return True\n    else:\n        Logger.warning(f\"Database not found: {Config.DB_PATH}\")\n        Logger.info(\"It will be created when service starts\")\n        return True\ndef check_cuda():",
+        "detail": "scripts.setup.check_env",
+        "documentation": {}
+    },
+    {
+        "label": "check_cuda",
+        "kind": 2,
+        "importPath": "scripts.setup.check_env",
+        "description": "scripts.setup.check_env",
+        "peekOfCode": "def check_cuda():\n    \"\"\"Check CUDA availability\"\"\"\n    python_path = Config.get_venv_python()\n    if not python_path:\n        return False\n    try:\n        code = \"\"\"\nimport torch\nif torch.cuda.is_available():\n    print(f\"✓ CUDA is available\")",
+        "detail": "scripts.setup.check_env",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "scripts.setup.check_env",
+        "description": "scripts.setup.check_env",
+        "peekOfCode": "def main():\n    \"\"\"Check environment\"\"\"\n    Logger.plain(\"\")\n    Logger.plain(\"=\" * 50)\n    Logger.plain(\"  Qwen3 Web Chat Environment Check\")\n    Logger.plain(\"=\" * 50)\n    Logger.plain(\"\")\n    checks = [\n        (\"Virtual environment\", check_venv_exists),\n        (\"Dependencies\", check_dependencies),",
+        "detail": "scripts.setup.check_env",
+        "documentation": {}
+    },
+    {
+        "label": "check_python",
+        "kind": 2,
+        "importPath": "scripts.setup.install_venv",
+        "description": "scripts.setup.install_venv",
+        "peekOfCode": "def check_python():\n    \"\"\"Check if Python 3.8+ is available\"\"\"\n    if sys.version_info < (3, 8):\n        Logger.error(f\"Python 3.8+ required, but got {sys.version_info.major}.{sys.version_info.minor}\")\n        return False\n    Logger.success(f\"Python {sys.version_info.major}.{sys.version_info.minor}.{sys.version_info.micro} detected\")\n    return True\ndef check_virtualenv():\n    \"\"\"Check if virtualenv is installed\"\"\"\n    try:",
+        "detail": "scripts.setup.install_venv",
+        "documentation": {}
+    },
+    {
+        "label": "check_virtualenv",
+        "kind": 2,
+        "importPath": "scripts.setup.install_venv",
+        "description": "scripts.setup.install_venv",
+        "peekOfCode": "def check_virtualenv():\n    \"\"\"Check if virtualenv is installed\"\"\"\n    try:\n        import virtualenv\n        Logger.success(f\"virtualenv {virtualenv.__version__} detected\")\n        return True\n    except ImportError:\n        Logger.warning(\"virtualenv not found, installing...\")\n        try:\n            subprocess.run([sys.executable, \"-m\", \"pip\", \"install\", \"--user\", \"virtualenv\"], ",
+        "detail": "scripts.setup.install_venv",
+        "documentation": {}
+    },
+    {
+        "label": "create_venv",
+        "kind": 2,
+        "importPath": "scripts.setup.install_venv",
+        "description": "scripts.setup.install_venv",
+        "peekOfCode": "def create_venv():\n    \"\"\"Create Python virtual environment\"\"\"\n    if Config.VENV_DIR.exists():\n        Logger.warning(f\"Virtual environment already exists: {Config.VENV_DIR}\")\n        return True\n    Logger.info(f\"Creating virtual environment: {Config.VENV_DIR}\")\n    try:\n        subprocess.run([sys.executable, \"-m\", \"virtualenv\", str(Config.VENV_DIR)], \n                     check=True, capture_output=True)\n        Logger.success(\"Virtual environment created\")",
+        "detail": "scripts.setup.install_venv",
+        "documentation": {}
+    },
+    {
+        "label": "install_dependencies",
+        "kind": 2,
+        "importPath": "scripts.setup.install_venv",
+        "description": "scripts.setup.install_venv",
+        "peekOfCode": "def install_dependencies():\n    \"\"\"Install Python dependencies in virtual environment\"\"\"\n    python_path = Config.get_venv_python()\n    if not python_path:\n        Logger.error(\"Virtual environment not found\")\n        return False\n    requirements_file = Config.PROJECT_ROOT / \"requirements.txt\"\n    if not requirements_file.exists():\n        Logger.error(f\"requirements.txt not found: {requirements_file}\")\n        return False",
+        "detail": "scripts.setup.install_venv",
+        "documentation": {}
+    },
+    {
+        "label": "verify_installation",
+        "kind": 2,
+        "importPath": "scripts.setup.install_venv",
+        "description": "scripts.setup.install_venv",
+        "peekOfCode": "def verify_installation():\n    \"\"\"Verify critical dependencies are installed\"\"\"\n    python_path = Config.get_venv_python()\n    if not python_path:\n        return False\n    packages = {\n        'torch': 'PyTorch',\n        'transformers': 'Transformers',\n        'chainlit': 'Chainlit',\n    }",
+        "detail": "scripts.setup.install_venv",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "scripts.setup.install_venv",
+        "description": "scripts.setup.install_venv",
+        "peekOfCode": "def main():\n    \"\"\"Setup virtual environment\"\"\"\n    Logger.plain(\"=\" * 50)\n    Logger.plain(\"  Qwen3 Web Chat Environment Setup\")\n    Logger.plain(\"=\" * 50)\n    Logger.plain(\"\")\n    steps = [\n        (\"Checking Python\", check_python),\n        (\"Checking virtualenv\", check_virtualenv),\n        (\"Creating virtual environment\", create_venv),",
+        "detail": "scripts.setup.install_venv",
+        "documentation": {}
+    },
+    {
+        "label": "Config",
+        "kind": 6,
+        "importPath": "scripts.utils.config",
+        "description": "scripts.utils.config",
+        "peekOfCode": "class Config:\n    \"\"\"Configuration singleton\"\"\"\n    # Paths\n    PROJECT_ROOT = Path(__file__).parent.parent.parent\n    SCRIPTS_DIR = PROJECT_ROOT / \"scripts\"\n    CHAINLIT_DB_PATH = Path.home() / \".qwen3_chainlit.db\"\n    DB_PATH = CHAINLIT_DB_PATH  # Alias for backward compatibility\n    VENV_DIR = Path.home() / \".venvs\" / \"qwen3\"\n    LOGS_DIR = PROJECT_ROOT / \"logs\"\n    LOG_FILE = LOGS_DIR / \"qwen3_web.log\"",
+        "detail": "scripts.utils.config",
+        "documentation": {}
+    },
+    {
+        "label": "Logger",
+        "kind": 6,
+        "importPath": "scripts.utils.logger",
+        "description": "scripts.utils.logger",
+        "peekOfCode": "class Logger:\n    \"\"\"Simple logger for console output\"\"\"\n    @staticmethod\n    def info(message: str):\n        \"\"\"Log info message\"\"\"\n        timestamp = datetime.now().strftime('%H:%M:%S')\n        if _is_tty():\n            print(f\"\\033[94m[{timestamp}] ℹ️  {message}\\033[0m\")\n        else:\n            print(f\"[{timestamp}] ℹ️  {message}\")",
+        "detail": "scripts.utils.logger",
+        "documentation": {}
+    },
+    {
+        "label": "PerformanceMonitor",
+        "kind": 6,
+        "importPath": "scripts.utils.logger",
+        "description": "scripts.utils.logger",
+        "peekOfCode": "class PerformanceMonitor:\n    \"\"\"Monitor and log token generation performance metrics\"\"\"\n    def __init__(self, name: str = \"Generation\"):\n        \"\"\"Initialize performance monitor\n        Args:\n            name: Name of the operation being monitored\n        \"\"\"\n        self.name = name\n        self.start_time = None\n        self.token_count = 0",
+        "detail": "scripts.utils.logger",
+        "documentation": {}
+    },
+    {
+        "label": "run_setup_command",
+        "kind": 2,
+        "importPath": "scripts.cli",
+        "description": "scripts.cli",
+        "peekOfCode": "def run_setup_command(cmd: list, description: str) -> bool:\n    \"\"\"Run a setup command\"\"\"\n    try:\n        Logger.info(f\"{description}...\")\n        result = subprocess.run(cmd, cwd=str(SCRIPTS_DIR))\n        return result.returncode == 0\n    except Exception as e:\n        Logger.error(f\"Failed to run {description}: {e}\")\n        return False\ndef setup_venv():",
+        "detail": "scripts.cli",
+        "documentation": {}
+    },
+    {
+        "label": "setup_venv",
+        "kind": 2,
+        "importPath": "scripts.cli",
+        "description": "scripts.cli",
+        "peekOfCode": "def setup_venv():\n    \"\"\"Setup virtual environment\"\"\"\n    cmd = [sys.executable, str(SCRIPTS_DIR / \"setup\" / \"install_venv.py\")]\n    return run_setup_command(cmd, \"Setting up virtual environment\")\ndef check_env():\n    \"\"\"Check environment\"\"\"\n    cmd = [sys.executable, str(SCRIPTS_DIR / \"setup\" / \"check_env.py\")]\n    return run_setup_command(cmd, \"Checking environment\")\ndef serve_start(port: int = 5000, model: str = \"Qwen/Qwen3-8B\", foreground: bool = False):\n    \"\"\"Start Chainlit server\"\"\"",
+        "detail": "scripts.cli",
+        "documentation": {}
+    },
+    {
+        "label": "check_env",
+        "kind": 2,
+        "importPath": "scripts.cli",
+        "description": "scripts.cli",
+        "peekOfCode": "def check_env():\n    \"\"\"Check environment\"\"\"\n    cmd = [sys.executable, str(SCRIPTS_DIR / \"setup\" / \"check_env.py\")]\n    return run_setup_command(cmd, \"Checking environment\")\ndef serve_start(port: int = 5000, model: str = \"Qwen/Qwen3-8B\", foreground: bool = False):\n    \"\"\"Start Chainlit server\"\"\"\n    from serve.server_manager import start_chainlit_server\n    return start_chainlit_server(port=port, model=model, foreground=foreground)\ndef serve_stop():\n    \"\"\"Stop server\"\"\"",
+        "detail": "scripts.cli",
+        "documentation": {}
+    },
+    {
+        "label": "serve_start",
+        "kind": 2,
+        "importPath": "scripts.cli",
+        "description": "scripts.cli",
+        "peekOfCode": "def serve_start(port: int = 5000, model: str = \"Qwen/Qwen3-8B\", foreground: bool = False):\n    \"\"\"Start Chainlit server\"\"\"\n    from serve.server_manager import start_chainlit_server\n    return start_chainlit_server(port=port, model=model, foreground=foreground)\ndef serve_stop():\n    \"\"\"Stop server\"\"\"\n    from serve.server_manager import stop_server\n    return stop_server()\ndef serve_restart(port: int = 5000, model: str = \"Qwen/Qwen3-8B\"):\n    \"\"\"Restart server\"\"\"",
+        "detail": "scripts.cli",
+        "documentation": {}
+    },
+    {
+        "label": "serve_stop",
+        "kind": 2,
+        "importPath": "scripts.cli",
+        "description": "scripts.cli",
+        "peekOfCode": "def serve_stop():\n    \"\"\"Stop server\"\"\"\n    from serve.server_manager import stop_server\n    return stop_server()\ndef serve_restart(port: int = 5000, model: str = \"Qwen/Qwen3-8B\"):\n    \"\"\"Restart server\"\"\"\n    from serve.server_manager import restart_server\n    return restart_server(port=port, model=model)\ndef serve_status():\n    \"\"\"Show server status\"\"\"",
+        "detail": "scripts.cli",
+        "documentation": {}
+    },
+    {
+        "label": "serve_restart",
+        "kind": 2,
+        "importPath": "scripts.cli",
+        "description": "scripts.cli",
+        "peekOfCode": "def serve_restart(port: int = 5000, model: str = \"Qwen/Qwen3-8B\"):\n    \"\"\"Restart server\"\"\"\n    from serve.server_manager import restart_server\n    return restart_server(port=port, model=model)\ndef serve_status():\n    \"\"\"Show server status\"\"\"\n    from serve.server_manager import status\n    return status()\ndef main():\n    \"\"\"Main CLI entry point\"\"\"",
+        "detail": "scripts.cli",
+        "documentation": {}
+    },
+    {
+        "label": "serve_status",
+        "kind": 2,
+        "importPath": "scripts.cli",
+        "description": "scripts.cli",
+        "peekOfCode": "def serve_status():\n    \"\"\"Show server status\"\"\"\n    from serve.server_manager import status\n    return status()\ndef main():\n    \"\"\"Main CLI entry point\"\"\"\n    import argparse\n    parser = argparse.ArgumentParser(\n        description=\"Qwen3 Web Chat Control Panel\",\n        prog=\"python cli.py\"",
+        "detail": "scripts.cli",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "scripts.cli",
+        "description": "scripts.cli",
+        "peekOfCode": "def main():\n    \"\"\"Main CLI entry point\"\"\"\n    import argparse\n    parser = argparse.ArgumentParser(\n        description=\"Qwen3 Web Chat Control Panel\",\n        prog=\"python cli.py\"\n    )\n    subparsers = parser.add_subparsers(dest=\"command\", help=\"Available commands\")\n    # Setup commands\n    setup_parser = subparsers.add_parser(\"setup\", help=\"Setup and installation\")",
+        "detail": "scripts.cli",
+        "documentation": {}
+    },
+    {
+        "label": "SCRIPTS_DIR",
+        "kind": 5,
+        "importPath": "scripts.cli",
+        "description": "scripts.cli",
+        "peekOfCode": "SCRIPTS_DIR = Path(__file__).parent\nsys.path.insert(0, str(SCRIPTS_DIR))\nfrom utils.logger import Logger\nfrom utils.config import Config\ndef run_setup_command(cmd: list, description: str) -> bool:\n    \"\"\"Run a setup command\"\"\"\n    try:\n        Logger.info(f\"{description}...\")\n        result = subprocess.run(cmd, cwd=str(SCRIPTS_DIR))\n        return result.returncode == 0",
+        "detail": "scripts.cli",
+        "documentation": {}
+    }
+]
